@@ -1,0 +1,47 @@
+# 密钥与本地敏感配置（严禁上传）
+.env
+.env.*
+**/.env
+**/.env.*
+app_config.json
+**/app_config.json
+*.key
+*.pem
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 打包构建产物与本地大模型权重
+build/
+dist/
+.models/
+
+# 运行时数据、日志、客户原图与输出成品
+input_images/
+output_images/
+meitu_cutouts/
+.style_ref/
+processed_log.json
+retouch_instructions.json
+test_batch_input/
+test_batch_output/
+test_pending_check/
+test_log.json
+参考/
+.agent/
+
+# 避免重复提交镜像目录（保留 backgrounds/）
+studio_backgrounds/
+
+# wa_crm 运行时敏感数据与日志
+wa_crm/data/
+wa_crm/logs/
+
+# macOS 系统文件
+.DS_Store
+._*

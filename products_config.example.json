@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "filename": "sample_01_single_bottle.jpeg",
+      "skus": [
+        {
+          "sku_id": "SKU-KAHLIA-01",
+          "product_name": "Kahlia 浅绿雾面单瓶香水",
+          "fragrance_notes": "",
+          "ingredients": "",
+          "usage_scene": "",
+          "preferred_colors": [],
+          "allowed_props": [],
+          "is_hero": true,
+          "expected_bottles": 1,
+          "expected_boxes": 0
+        }
+      ]
+    },
+    {
+      "filename": "sample_02_transparent_box_mix.jpeg",
+      "skus": [
+        {
+          "sku_id": "SKU-DG-LIGHT-01",
+          "product_name": "清冽柑橘淡香精（透明玻璃瓶+礼盒）",
+          "fragrance_notes": "柑橘调 清新",
+          "ingredients": "佛手柑、柠檬、白麝香",
+          "usage_scene": "白天通勤",
+          "preferred_colors": ["浅米灰", "清透暖白"],
+          "allowed_props": ["远景少量柑橘叶", "台面后侧浅米亚麻织物"],
+          "is_hero": true,
+          "expected_bottles": 1,
+          "expected_boxes": 2
+        }
+      ]
+    },
+    {
+      "filename": "sample_03_occlusion_box_mix.jpeg",
+      "skus": [
+        {
+          "sku_id": "SKU-BOND-NIGHT-09",
+          "product_name": "暗夜木质星形香水（瓶盒遮挡组合）",
+          "fragrance_notes": "木质调 琥珀",
+          "ingredients": "雪松、乌木、琥珀",
+          "usage_scene": "晚间聚会",
+          "preferred_colors": ["深胡桃木色", "暖金微光"],
+          "allowed_props": ["台面侧后方低调拉丝黄铜小饰盘", "远景深色丝绒织物"],
+          "is_hero": true,
+          "expected_bottles": 1,
+          "expected_boxes": 2
+        }
+      ]
+    },
+    {
+      "filename": "sample_04_same_sku_multi_set.jpeg",
+      "skus": [
+        {
+          "sku_id": "SKU-MALLOW-SET",
+          "product_name": "甜美花果礼盒套装（同款多瓶）",
+          "fragrance_notes": "花香调 果香",
+          "ingredients": "粉红玫瑰、覆盆子、香草",
+          "usage_scene": "浪漫约会",
+          "preferred_colors": ["柔雾粉杏", "奶油白"],
+          "allowed_props": ["画面边缘少量柔和粉白花瓣", "台面后侧奶油丝绒褶皱"],
+          "is_hero": true
+        }
+      ]
+    },
+    {
+      "filename": "sample_05_same_sku_two_bottles.png",
+      "skus": [
+        {
+          "sku_id": "SKU-KAHLIA-01",
+          "product_name": "Kahlia 浅绿雾面单瓶香水（同款双瓶）",
+          "fragrance_notes": "",
+          "ingredients": "",
+          "usage_scene": "",
+          "preferred_colors": [],
+          "allowed_props": [],
+          "is_hero": true,
+          "expected_bottles": 2,
+          "expected_boxes": 0
+        }
+      ]
+    },
+    {
+      "filename": "sample_06_diff_sku_multi_bottles.png",
+      "skus": [
+        {
+          "sku_id": "SKU-VALENTINO-AMBER",
+          "product_name": "罗马琥珀木质香水（主推款）",
+          "fragrance_notes": "木质调 东方琥珀",
+          "ingredients": "香草、檀香、雪松",
+          "usage_scene": "晚间聚会",
+          "preferred_colors": ["深胡桃木", "暖金琥珀"],
+          "allowed_props": ["台面侧后方拉丝黄铜小托盘", "远景暗调丝绒织物"],
+          "is_hero": true,
+          "expected_bottles": 1,
+          "expected_boxes": 0
+        },
+        {
+          "sku_id": "SKU-DG-LIGHT-01",
+          "product_name": "清冽柑橘淡香精（搭配款）",
+          "fragrance_notes": "柑橘调 清新",
+          "ingredients": "佛手柑、白麝香",
+          "usage_scene": "白天通勤",
+          "preferred_colors": ["清透浅金"],
+          "allowed_props": [],
+          "is_hero": false,
+          "expected_bottles": 1,
+          "expected_boxes": 0
+        }
+      ]
+    }
+  ]
+}

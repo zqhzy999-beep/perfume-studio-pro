@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- macOS launchd 定时任务唯一标识 -->
+    <key>Label</key>
+    <string>com.foreigntrade.wa-crm.daily</string>
+
+    <!-- 每天 17:00 自动执行的主调度脚本 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/wa_crm/run_daily_pipeline.sh</string>
+    </array>
+
+    <!-- 工作目录 -->
+    <key>WorkingDirectory</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图</string>
+
+    <!-- 每天下午 17:00（本地时间）自动触发 -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>17</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <!-- 环境变量配置（兼容 Apple Silicon / Intel Homebrew 与 Antigravity 路径） -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/Users/crewfisher/.gemini/antigravity/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>LANG</key>
+        <string>zh_CN.UTF-8</string>
+        <key>LC_ALL</key>
+        <string>zh_CN.UTF-8</string>
+    </dict>
+
+    <!-- 日志输出路径 -->
+    <key>StandardOutPath</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/wa_crm/logs/launchd_stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/wa_crm/logs/launchd_stderr.log</string>
+
+    <!-- 仅按定时触发，不在刚 load 时立刻执行 -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <!-- 后台低干扰运行 -->
+    <key>ProcessType</key>
+    <string>Background</string>
+</dict>
+</plist>

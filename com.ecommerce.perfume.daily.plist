@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 任务唯一标识 -->
+    <key>Label</key>
+    <string>com.ecommerce.perfume.daily</string>
+
+    <!-- 执行的命令与参数（请确认 Python 路径与项目目录） -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/.venv/bin/python</string>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/perfume_retoucher.py</string>
+        <string>--mode</string>
+        <string>scan</string>
+        <string>--input</string>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/input_images</string>
+        <string>--output</string>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/output_images</string>
+        <string>--log-file</string>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/processed_log.json</string>
+    </array>
+
+    <!-- 工作目录 -->
+    <key>WorkingDirectory</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图</string>
+
+    <!-- 每天定时运行时间：此处设为每天凌晨 02:30 自动查漏补缺（可按需修改 Hour 和 Minute） -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>2</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+
+    <!-- 环境变量配置，确保 rembg 模型缓存路径和 PATH 正常 -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>U2NET_HOME</key>
+        <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/.models</string>
+    </dict>
+
+    <!-- 标准输出与错误日志路径 -->
+    <key>StandardOutPath</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/output_images/logs/launchd_stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/crewfisher/Desktop/anti项目文件/自动化修图/output_images/logs/launchd_stderr.log</string>
+
+    <!-- 降低后台 I/O 与 CPU 抢占优先级，不影响前台日常办公 -->
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>LowPriorityIO</key>
+    <true/>
+</dict>
+</plist>
